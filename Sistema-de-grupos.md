@@ -1,4 +1,4 @@
-# Sistema de logs 
+# Sistema de grupos
 
 🔗 **Aqui você irá encontrar todas as exports disponíveis no sistema de logs!**
 
